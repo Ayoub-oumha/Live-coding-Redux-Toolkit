@@ -1,10 +1,9 @@
-import { useSelector , useDispatch} from "react-redux";
 import { Outlet, NavLink } from "react-router";
-import Cart from "../components/Cart";
-import { resetCart } from "../store/slices/features/cart/cartSlice";
 
 export default function MainLayout() {
-    const dispatch = useDispatch() ;
+
+  
+
     
   return (
     <>
@@ -13,9 +12,9 @@ export default function MainLayout() {
         <NavLink to="/about">About</NavLink>
         <NavLink to="/services">Services</NavLink>
         <NavLink to="/contact">Contact</NavLink>
-        <NavLink to="/product">Contact</NavLink>
-        <Cart/>
-        <button onClick={()=> dispatch(resetCart())}>clear</button>
+        <NavLink to="/product">Product</NavLink>
+        <NavLink to="/cart">Cart</NavLink>
+
       </nav>
 
       <hr />

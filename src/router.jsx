@@ -6,7 +6,8 @@ import About from "./pages/About";
 import Services from "./pages/Services";
 import Contact from "./pages/Contact";
 import ErrorBoundary from "./components/ErrorBoundary";
-import Product from "./pages/product";
+import ProduitList from "./pages/ProduitList";
+import Cart from "./components/Cart";
 
 const companiesLoader = async () => {
   const response = await fetch("https://dummyjson.com/products/300");
@@ -31,7 +32,10 @@ export const router = createBrowserRouter([
         errorElement: <ErrorBoundary />
       },
       { path: "contact", element: <Contact /> },
-      { path: "product", element: <Product/>},
+      { path: "product", element: <ProduitList/>},
+      { path: "cart", element: <Cart  />},
+
+      
     ],
   },
 ]);
